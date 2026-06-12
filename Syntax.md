@@ -15,14 +15,14 @@ Mathematical term evaluation follows strict operator precedence guidelines. For 
 ### **![][image4]![][image5]Scoped Structural Blocks**
 
 Blocks in Onyx are parsed sequentially inside square boundary nodes:
-
+```
 \# Sequential Scope Block Execution  
 \[  
     let multiplier \= 5  
     let calculation \= (multiplier \* 4\) \+ 10  
     print(calculation)  
 \]
-
+```
 ## **2\. Compiling and Bytecode Architecture**
 
 Onyx source code units are compiled down into highly compact, cross-platform binary instructions (.onyxb) featuring an explicit Little Endian signature.
